@@ -1,0 +1,28 @@
+// Version: 1.0.0
+type AnalysisResult__663594346 =
+  {
+    classification : Classification__452719099;
+    confidence : Nat;
+    reason : Text;
+    sentiment : Sentiment__218139161
+  };
+type Classification__452719099 = {#Fake; #Real; #Suspicious};
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type ReviewEntry__646887208 =
+  {
+    id : Nat;
+    result : AnalysisResult__663594346;
+    text : Text;
+    timestamp : Int
+  };
+type Sentiment__218139161 = {#Negative; #Neutral; #Positive};
+actor {
+  stable history :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?ReviewEntry__646887208]];
+      var elementIndex : Nat__490723111
+    };
+  stable nextId : {var value : Nat}
+};

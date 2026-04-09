@@ -1,0 +1,23 @@
+{
+  "overview": "Sentinel AI is a premium fake review detector that uses smart NLP heuristics to classify user-submitted reviews as Real, Suspicious, or Fake — complete with confidence scores, sentiment analysis, and detailed explanations.",
+  "features": [
+    "Premium AI SaaS landing page with gradient hero section and stats",
+    "Email/password authentication with localStorage (signup, login, logout)",
+    "Smart rule-based NLP heuristics for review analysis (no external APIs)",
+    "Color-coded result cards with confidence bars and sentiment badges",
+    "Review history with delete functionality",
+    "About, Contact, and Feedback pages",
+    "Dark premium UI with cyan/blue/purple gradients",
+    "Fully responsive mobile and desktop layout"
+  ],
+  "category": "productivity",
+  "tags": [
+    "ai",
+    "nlp",
+    "review-detector",
+    "saas",
+    "dark-ui",
+    "authentication"
+  ],
+  "last_updated": "2026-04-08T17:09:14.564Z"
+}

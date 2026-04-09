@@ -1,0 +1,33 @@
+type Sentiment = 
+ variant {
+   Negative;
+   Neutral;
+   Positive;
+ };
+type ReviewEntry = 
+ record {
+   id: nat;
+   result: AnalysisResult;
+   "text": text;
+   timestamp: int;
+ };
+type Classification = 
+ variant {
+   Fake;
+   Real;
+   Suspicious;
+ };
+type AnalysisResult = 
+ record {
+   classification: Classification;
+   confidence: nat;
+   reason: text;
+   sentiment: Sentiment;
+ };
+service : {
+  analyzeReview: ("text": text) -> (AnalysisResult);
+  clearHistory: () -> ();
+  deleteReview: (id: nat) -> (bool);
+  getHistory: () -> (vec ReviewEntry) query;
+  saveReview: ("text": text, result: AnalysisResult) -> (nat);
+}
